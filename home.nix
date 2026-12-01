@@ -18,7 +18,6 @@
     reaper
     freerdp
     moonlight-qt
-    chrome
   ];
 
   programs.bash = {
